@@ -1,0 +1,27 @@
+﻿@page
+@model site.Pages.Feedbacks.DetailsModel
+
+@{
+    ViewData["Title"] = "Детали отзыва";
+}
+
+<head>
+    <link rel="stylesheet" href="~/css/contact.css" asp-append-version="true" />
+</head>
+
+<div class="profile-container">
+    <h1 class="profile-title">Детали отзыва</h1>
+
+    <div class="profile-details">
+        <p><strong>Имя:</strong> @Model.Feedback.Name</p>
+        <p><strong>Фамилия:</strong> @Model.Feedback.Surname</p>
+        <p><strong>Возраст:</strong> @Model.Feedback.Age</p>
+        <p><strong>Email:</strong> @Model.Feedback.Email</p>
+        <p><strong>Сообщение:</strong> @Model.Feedback.Message</p>
+    </div>
+
+    <div class="btn-group">
+        <a asp-page="./Delete" asp-route-id="@Model.Feedback.Id" class="excursion-link">Удалить</a>
+        <a asp-page="./Index" class="excursion-link">Назад к списку</a>
+    </div>
+</div>

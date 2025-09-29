@@ -1,0 +1,60 @@
+﻿@page
+@model site.Pages.Authorization.ProfileModel
+@{
+}
+<head>
+    <link rel="stylesheet" href="~/css/guide.css" asp-append-version="true" />
+</head>
+<div>
+        <h2>Личный кабинет</h2>
+    <hr />
+    <div class="profile-info">
+        <div>
+            <strong>@Html.DisplayNameFor(model => model.Guide.Name):</strong>
+            <span>@Html.DisplayFor(model => model.Guide.Name)</span>
+        </div>
+        <div>
+            <strong>@Html.DisplayNameFor(model => model.Guide.Surname):</strong>
+            <span>@Html.DisplayFor(model => model.Guide.Surname)</span>
+        </div>
+        <div>
+            <strong>@Html.DisplayNameFor(model => model.Guide.IsMale):</strong>
+            <span>@Html.DisplayFor(model => model.Guide.Gender)</span>
+        </div>
+        <div>
+            <strong>@Html.DisplayNameFor(model => model.Guide.Age):</strong>
+            <span>@Html.DisplayFor(model => model.Guide.Age)</span>
+        </div>
+        <div>
+            <strong>@Html.DisplayNameFor(model => model.Guide.Email):</strong>
+            <span>@Html.DisplayFor(model => model.Guide.Email)</span>
+        </div>
+    </div>
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>
+                    @Html.DisplayNameFor(model => model.Excursions[0].Name)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Excursions[0].Description)
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Excursions)
+            {
+                <tr>
+                    <td>
+                        <a asp-page="/Excursions/Details" asp-route-id="@item.Id">@Html.DisplayFor(modelItem => item.Name)</a>
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Description)
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <a asp-page="/Excursions/Create" class="btn-primary-large">Создать экскурсию</a>
+</div>

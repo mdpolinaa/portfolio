@@ -1,0 +1,133 @@
+﻿/* accessible.css */
+body {
+    transition: all 0.3s ease;
+}
+
+.high-contrast {
+    background-color: black;
+    color: yellow;
+}
+
+.high-contrast1 {
+    background-color: #785216;
+    color: #63ff59;
+}
+
+.high-contrast2 {
+    background-color: #85eeff;
+    color: black;
+}
+
+.large-text {
+    font-size: 1.5em;
+}
+
+/* Плашка */
+.top-banner {
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 10px 20px;
+    height: 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.3s ease;
+    transform: translateY(-100%);
+    display: flex;
+    justify-content: space-evenly; /* Равномерное распределение с отступами между изображениями */
+    gap: 10px; /* Отступ между картинками */
+}
+
+    .top-banner.hidden {
+        display: none;
+    }
+
+body.banner-visible header {
+    margin-top: 60px; /* Отодвигает шапку вниз, если плашка видна */
+}
+
+/* Настройки панели */
+.settings-panel {
+    display: flex;
+    flex-wrap: wrap; /* Разрешаем кнопкам переноситься на новую строку */
+    justify-content: space-evenly; /* Равномерное распределение кнопок */
+    gap: 20px; /* Добавляем отступы между кнопками */
+    width: 100%;
+}
+
+/* Для каждого блока кнопок */
+.button-container {
+    display: flex;
+    flex-direction: column; /* Располагаем подписи и кнопки вертикально */
+    align-items: center; /* Центрируем кнопки по горизонтали */
+    width: 80px; /* Ограничиваем ширину для каждой группы кнопок */
+    text-align: center; /* Центрируем текст подписи */
+}
+
+    /* Стиль для подписей */
+    .button-container span {
+        font-size: 12px;
+        margin-bottom: 10px; /* Отступ между подписью и кнопкой */
+        font-weight: bold;
+    }
+
+/* Кнопки внутри панели */
+button {
+    width: 40px; /* Устанавливаем одинаковую ширину для кнопок */
+    height: 40px; /* Устанавливаем одинаковую высоту для кнопок */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+    /* Эффект при наведении на кнопку */
+    button:hover {
+        transform: scale(1.1);
+    }
+
+    /* Для иконок в кнопках */
+    button img {
+        width: 32px;
+        height: 32px;
+        transition: filter 0.3s ease;
+    }
+
+        /* Цветные иконки при наведении */
+        button img:hover {
+            filter: none; /* При наведении иконки становятся цветными */
+        }
+
+
+/* Иконки */
+button img:hover {
+    filter: none; /* При наведении иконки цветные */
+}
+
+/* Чёрно-белые изображения на сайте */
+body.black-and-white-images img {
+    filter: grayscale(100%) !important;
+    transition: filter 0.3s ease;
+}
+
+/* Удаление всех изображений, кроме иконок */
+body.no-images img:not(.icon) {
+    display: none !important;
+}
+
+/* Цветные изображения */
+body.color-images img {
+    filter: none !important;
+}
+
+
+

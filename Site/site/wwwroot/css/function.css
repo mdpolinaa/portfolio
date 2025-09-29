@@ -1,0 +1,489 @@
+﻿body {
+    background: silver;
+}
+
+/* Основные стили формы */
+.col-md-4 {
+    width: 80%;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: var(--form-bg-color);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h4 {
+    text-align: center;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+/* Поля ввода */
+.form-control {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid var(--input-border-color);
+    border-radius: 5px;
+    font-size: 18px; /* Увеличенный размер текста */
+    background: var(--input-bg-color);
+    color: var(--input-text-color);
+}
+
+    .form-control:focus {
+        border-color: var(--primary-color);
+        outline: none;
+    }
+
+/* Стили для валидации */
+.text-danger {
+    display: block;
+    color: red;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 5px;
+}
+
+/* Кнопки */
+.btn-primary, .btn-danger, .btn-secondary, .btn-warning {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border: none;
+    background: var(--button-bg-color); /* Цвет фона кнопки */
+    color: var(--button-text-color); /* Цвет текста на кнопке */
+}
+
+.btn-primary:hover, .btn-danger:hover, .btn-secondary:hover, .btn-warning:hover {
+    background: var(--button-hover-color); /* Цвет фона при наведении */
+}
+
+/* Обычная тема */
+body {
+    --button-bg-color: #ff6a00; /* Оранжевый цвет кнопок */
+    --button-text-color: #fff; /* Белый текст на кнопках */
+    --button-hover-color: #d96614; /* Темно-оранжевый при наведении */
+}
+
+/* Высокий контраст (черный/желтый) */
+body.high-contrast {
+    --button-bg-color: yellow; /* Желтый цвет кнопок */
+    --button-text-color: black; /* Черный текст на кнопках */
+    --button-hover-color: #ffff99; /* Светло-желтый при наведении */
+}
+
+/* Контрастная тема (коричневый/зеленый) */
+body.high-contrast1 {
+    --button-bg-color: #63ff59; /* Зеленый цвет кнопок */
+    --button-text-color: #4d2600; /* Коричневый текст на кнопках */
+    --button-hover-color: #99ff99; /* Светло-зеленый при наведении */
+}
+
+/* Контрастная тема (голубой/черный) */
+    body.high-contrast2 {
+        --button-bg-color: black; /* Голубой цвет кнопок */
+        --button-text-color: #85eeff; /* Черный текст на кнопках */
+        --button-hover-color: #b3f0ff; /* Светло-голубой при наведении */
+    }
+
+/* Ссылка отмены */
+.cancel-link, .btn-cancel {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+    color: var(--link-color);
+    text-decoration: none;
+    border: 1px solid var(--link-border-color);
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+    .cancel-link:hover, .btn-cancel:hover {
+        text-decoration: underline;
+    }
+
+/* Стили для изображений */
+.image-group {
+    border: 2px solid var(--image-border-color);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: var(--image-bg-color);
+}
+
+    .image-group label {
+        color: var(--image-text-color);
+    }
+
+    .image-group .btn-danger {
+        margin-top: 5px;
+    }
+
+/* Темы */
+body {
+    background-color: silver;
+    color: #000000;
+    --form-bg-color: #fff;
+    --text-color: #000;
+    --input-bg-color: #fff;
+    --input-text-color: #000;
+    --input-border-color: #ccc;
+    --primary-color: #ff6a00;
+    --primary-hover-color: #d96614;
+    --button-text-color: #fff;
+    --link-color: #007bff;
+    --link-border-color: #007bff;
+    --image-border-color: #ddd;
+    --image-bg-color: #f9f9f9;
+    --image-text-color: #555;
+    --delete-info-bg-color: #f8f9fa;
+    --dd-bg-color: #fff;
+    --dd-text-color: #333;
+    --modal-bg-color: #fff;
+    --modal-text-color: #000;
+    --modal-header-bg-color: #ff6a00;
+    --modal-header-text-color: #fff;
+    --modal-footer-bg-color: #fff;
+    --danger-color: #ff6a00;
+    --button-text-color: black;
+}
+
+    /* Высокий контраст (черный/желтый) */
+    body.high-contrast {
+        background: black;
+        color: yellow;
+        --form-bg-color: black;
+        --text-color: yellow;
+        --input-bg-color: black;
+        --input-text-color: yellow;
+        --input-border-color: yellow;
+        --primary-color: yellow;
+        --primary-hover-color: white;
+        --button-text-color: black;
+        --link-color: yellow;
+        --link-border-color: yellow;
+        --image-border-color: yellow;
+        --image-bg-color: black;
+        --image-text-color: yellow;
+        --delete-info-bg-color: black;
+        --dd-bg-color: black;
+        --dd-text-color: yellow;
+        --modal-bg-color: black;
+        --modal-text-color: yellow;
+        --modal-header-bg-color: yellow;
+        --modal-header-text-color: black;
+        --modal-footer-bg-color: black;
+        --danger-color: yellow;
+        --button-text-color: black;
+    }
+
+    /* Контрастная тема (коричневый/зеленый) */
+    body.high-contrast1 {
+        background: #4d2600;
+        color: #63ff59;
+        --form-bg-color: #4d2600;
+        --text-color: #63ff59;
+        --input-bg-color: #4d2600;
+        --input-text-color: #63ff59;
+        --input-border-color: #63ff59;
+        --primary-color: #63ff59;
+        --primary-hover-color: white;
+        --button-text-color: #4d2600;
+        --link-color: #63ff59;
+        --link-border-color: #63ff59;
+        --image-border-color: #63ff59;
+        --image-bg-color: #4d2600;
+        --image-text-color: #63ff59;
+        --delete-info-bg-color: #4d2600;
+        --dd-bg-color: #4d2600;
+        --dd-text-color: #63ff59;
+        --modal-bg-color: #4d2600;
+        --modal-text-color: #63ff59;
+        --modal-header-bg-color: #63ff59;
+        --modal-header-text-color: #4d2600;
+        --modal-footer-bg-color: #4d2600;
+        --danger-color: #63ff59;
+        --button-text-color: #4d2600;
+    }
+
+    /* Контрастная тема (голубой/черный) */
+    body.high-contrast2 {
+        background: #85eeff;
+        color: black;
+        --form-bg-color: #85eeff;
+        --text-color: black;
+        --input-bg-color: #85eeff;
+        --input-text-color: black;
+        --input-border-color: black;
+        --primary-color: black;
+        --primary-hover-color: white;
+        --button-text-color: #85eeff;
+        --link-color: black;
+        --link-border-color: black;
+        --image-border-color: black;
+        --image-bg-color: #85eeff;
+        --image-text-color: black;
+        --delete-info-bg-color: #85eeff;
+        --dd-bg-color: #85eeff;
+        --dd-text-color: black;
+        --modal-bg-color: #85eeff;
+        --modal-text-color: black;
+        --modal-header-bg-color: black;
+        --modal-header-text-color: #85eeff;
+        --modal-footer-bg-color: #85eeff;
+        --danger-color: black;
+        --button-text-color: #85eeff;
+    }
+
+
+/* Стили для формы редактирования */
+.edit-container, .edit-form {
+    width: 80%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background: var(--form-bg-color);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.edit-form {
+    text-align: left;
+    border: 2px solid var(--image-border-color);
+    width: 90%;
+}
+
+    .edit-form .form-group {
+        margin-bottom: 15px;
+    }
+
+    .edit-form label {
+        display: block;
+        color: var(--text-color);
+        margin-bottom: 5px;
+    }
+
+    .edit-form .image-group {
+        border: 2px solid var(--image-border-color);
+        border-radius: 10px;
+        padding: 10px;
+        background: var(--image-bg-color);
+    }
+
+.modal-content, .modal-header, .modal-footer {
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+ .modal-header {
+        background: var(--modal-header-bg-color);
+        color: var(--modal-header-text-color);
+    }
+
+ .modal-footer {
+        background: var(--modal-footer-bg-color);
+    }
+
+ .modal-body {
+        background: var(--modal-bg-color);
+        color: var(--modal-text-color);
+    }
+
+ .modal-title {
+        font-weight: bold;
+    }
+
+
+
+/* Стили для формы удаления */
+.delete-container {
+    width: 80%;
+    max-width: 800px; /* Увеличьте максимальную ширину */
+    margin: 50px auto; /* Центрирование */
+    padding: 30px;
+    background: var(--form-bg-color);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+    .delete-container h2 {
+        text-align: center;
+        color: var(--text-color);
+        margin-bottom: 20px;
+    }
+
+    .delete-container .delete-info {
+        background: var(--delete-info-bg-color);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        margin-bottom: 20px;
+        border: 2px solid var(--input-border-color);
+    }
+
+        .delete-container .delete-info dt {
+            font-weight: bold;
+            color: var(--text-color);
+            margin-top: 10px;
+        }
+
+        .delete-container .delete-info dd {
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            margin-bottom: 10px;
+            background: var(--dd-bg-color);
+            color: var(--dd-text-color);
+            border: 1px solid var(--input-border-color);
+        }
+
+    .delete-container .btn-danger {
+        padding: 12px;
+        border-radius: 5px;
+        text-align: center;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        border: none;
+        background: var(--danger-color);
+        color: var(--button-text-color);
+        display: inline-block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+        .delete-container .btn-danger:hover {
+            background: var(--danger-hover-color);
+        }
+
+    .delete-container .btn-cancel-container {
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    .delete-container .btn-cancel {
+        display: inline-block;
+        padding: 10px;
+        text-align: center;
+        color: var(--link-color);
+        text-decoration: none;
+        border: 1px solid var(--link-border-color);
+        border-radius: 5px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+        .delete-container .btn-cancel:hover {
+            text-decoration: underline;
+        }
+
+.link-text {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    width: 100%;
+}
+
+.large-text {
+    font-size: 1.5rem; /* Увеличенный размер текста */
+    transition: transform 0.2s ease;
+}
+
+    .large-text .form-control {
+        font-size: 1.5rem; /* Увеличенный размер текста для полей ввода */
+    }
+
+    .large-text label {
+        font-size: 1.5rem; /* Увеличенный размер текста для меток */
+    }
+
+    .large-text .btn-primary {
+        font-size: 1.5rem !important; /* Увеличенный размер текста для кнопок */
+    }
+
+/* Стили для формы создания */
+/* Стили для формы создания */
+.create-container {
+    width: 80%; /* Ширина контейнера */
+    max-width: 800px; /* Максимальная ширина */
+    margin: 50px auto; /* Центрирование по горизонтали */
+    padding: 30px;
+    background: var(--form-bg-color);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center; /* Центрирование текста внутри контейнера */
+}
+
+.create-form {
+    width: 100%; /* Форма занимает всю ширину контейнера */
+    text-align: left; /* Текст внутри формы выравнивается по левому краю */
+    border: 2px solid var(--image-border-color);
+    padding: 20px;
+    border-radius: 10px;
+    background: var(--form-bg-color);
+    margin-top: 20px; /* Отступ сверху для формы */
+}
+
+    .create-form .form-group {
+        margin-bottom: 15px;
+    }
+
+    .create-form label {
+        display: block;
+        color: var(--text-color);
+        margin-bottom: 5px;
+    }
+
+    .create-form .form-control {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid var(--input-border-color);
+        border-radius: 5px;
+        font-size: 18px; /* Увеличенный размер текста */
+        background: var(--input-bg-color);
+        color: var(--input-text-color);
+    }
+
+        .create-form .form-control:focus {
+            border-color: var(--primary-color);
+            outline: none;
+        }
+
+    .create-form .image-group {
+        border: 2px solid var(--image-border-color);
+        border-radius: 10px;
+        padding: 10px;
+        background: var(--image-bg-color);
+        margin-bottom: 10px;
+    }
+
+    .create-form .btn-danger {
+        margin-top: 5px;
+    }
+
+.large-text .btn-primary,
+.large-text .btn-secondary,
+.large-text .btn-danger,
+.large-text .btn-warning,
+.large-text .btn-sm {
+    font-size: 1.5rem !important; /* Увеличенный размер текста */
+    transition: all 0.3s ease; /* Плавные переходы */
+    display: flex;
+    justify-content: center;
+}

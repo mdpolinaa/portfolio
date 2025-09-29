@@ -1,0 +1,220 @@
+﻿/* Основной стиль для формы входа */
+body {
+    background: silver;
+}
+
+main {
+    width: 60%;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Стили для элементов формы */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-input {
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 2px solid #444;
+    outline: none;
+    transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+    .form-input:focus {
+        border-color: #3498db;
+        background: #eef6ff;
+        box-shadow: 0 0 8px rgba(52, 152, 219, 0.7);
+    }
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background: #ff6a00;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+    .submit-button:hover {
+        background: #2980b9;
+    }
+
+/* Сообщение об ошибке */
+.error-message {
+    width: 100%;
+    max-width: 500px;
+    color: black !important;
+    background-color: #BC8389;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px auto;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 2px solid #7A2B32;
+}
+
+
+/* Стили для текста ошибок валидации */
+.text-danger {
+    color: #dc3545; /* Красный цвет */
+    margin-top: 5px; /* Отступ сверху */
+    font-weight: bold;
+}
+
+
+/* ======== Контрастные режимы ========= */
+
+/* High Contrast (черный фон, желтый текст) */
+body.high-contrast {
+    background-color: black;
+    color: yellow;
+}
+
+    body.high-contrast main {
+        background: black;
+        color: yellow;
+        border: 2px solid yellow;
+    }
+
+    body.high-contrast h2,
+    body.high-contrast label {
+        color: yellow;
+    }
+
+    body.high-contrast .form-input {
+        background: black;
+        color: yellow;
+        border: 1px solid yellow;
+    }
+
+        body.high-contrast .form-input:focus {
+            border-color: yellow;
+            box-shadow: 0 0 5px yellow;
+        }
+
+    body.high-contrast .submit-button {
+        background: yellow;
+        color: black;
+    }
+
+        body.high-contrast .submit-button:hover {
+            background: orange;
+        }
+
+    body.high-contrast .error-message {
+        color: red;
+    }
+
+/* High Contrast 1 (темно-желтый фон, зеленый текст) */
+body.high-contrast1 {
+    background-color: #785216;
+    color: #63ff59;
+}
+
+    body.high-contrast1 main {
+        background: #785216;
+        color: #63ff59;
+        border: 2px solid #63ff59;
+    }
+
+    body.high-contrast1 h2,
+    body.high-contrast1 label {
+        color: #63ff59;
+    }
+
+    body.high-contrast1 .form-input {
+        background: #633f12;
+        color: #63ff59;
+        border: 1px solid #63ff59;
+    }
+
+        body.high-contrast1 .form-input:focus {
+            border-color: #63ff59;
+            box-shadow: 0 0 5px #63ff59;
+        }
+
+    body.high-contrast1 .submit-button {
+        background: #63ff59;
+        color: #785216;
+    }
+
+        body.high-contrast1 .submit-button:hover {
+            background: #48cc3b;
+        }
+
+    body.high-contrast1 .error-message {
+        color: red;
+    }
+
+/* High Contrast 2 (голубой фон, черный текст) */
+body.high-contrast2 {
+    background-color: #85eeff;
+    color: black;
+}
+
+    body.high-contrast2 main {
+        background: #85eeff;
+        color: black;
+        border: 2px solid black;
+    }
+
+    body.high-contrast2 h2,
+    body.high-contrast2 label {
+        color: black;
+    }
+
+    body.high-contrast2 .form-input {
+        background: #5fcce0;
+        color: black;
+        border: 1px solid black;
+    }
+
+        body.high-contrast2 .form-input:focus {
+            border-color: black;
+            box-shadow: 0 0 5px black;
+        }
+
+    body.high-contrast2 .submit-button {
+        background: black;
+        color: #85eeff;
+    }
+
+        body.high-contrast2 .submit-button:hover {
+            background: #444;
+        }
+
+    body.high-contrast2 .error-message {
+        color: red;
+    }
+
+.large-text .submit-button {
+    font-size: 1.5rem; /* Увеличенный размер текста */
+    transition: transform 0.2s ease;
+}

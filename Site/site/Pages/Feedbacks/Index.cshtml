@@ -1,0 +1,46 @@
+﻿@page
+@model site.Pages.Feedbacks.IndexModel
+
+@{
+    ViewData["Title"] = "Список отзывов";
+}
+
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/contact.css" asp-append-version="true" />
+</head>
+
+<div class="profile-container">
+    <h1 class="profile-title">Обратная связь</h1>
+
+    <table class="feedback-table">
+        <thead>
+            <tr>
+                <th>Имя</th>
+                <th>Фамилия</th>
+                <th>Возраст</th>
+                <th>Email</th>
+                <th>Сообщение</th>
+                <th>Действия</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Feedback)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Surname</td>
+                    <td>@item.Age</td>
+                    <td>@item.Email</td>
+                    <td>@item.Message</td>
+                    <td>
+                        <a asp-page="./Details" asp-route-id="@item.Id" class="excursion-link">Детали</a> |
+                        <a asp-page="./Delete" asp-route-id="@item.Id" class="excursion-link">Удалить</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

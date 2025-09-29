@@ -1,0 +1,290 @@
+﻿/* Основной стиль для личного кабинета */
+body {
+    background: silver;
+}
+
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    line-height: 30px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Стили для профиля */
+.profile-info {
+    margin-bottom: 20px;
+}
+
+    .profile-info div {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        background-color: #f9f9f9;
+    }
+
+        .profile-info div strong {
+            color: #333;
+        }
+
+/* Таблица */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+}
+
+    table th, table td {
+        padding: 12px;
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+        
+    }
+
+    table th {
+       
+        font-weight: bold;
+    }
+
+    table tbody tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    table a {
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+        table a:hover {
+            color: #d96614;
+        }
+
+/* Кнопки */
+.btn-primary {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #ff6a00;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+    .btn-primary:hover {
+        background-color: #d96614;
+    }
+
+.btn-primary-large {
+    display: block;
+    padding: 15px 40px;
+    background-color: #ff6a00;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 30px;
+    transition: background-color 0.3s;
+    text-align: center;
+    width: fit-content;
+    margin: 20px auto;
+}
+
+    .btn-primary-large:hover {
+        background-color: #d96614;
+    }
+
+/* Стили для ошибок */
+.error-message {
+    color: #ff0000;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Для адаптивности */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+        header .logo {
+            font-size: 26px;
+        }
+
+    main {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .profile-info div {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Высокий контраст (желтый на черном) */
+body.high-contrast {
+    background-color: black;
+    color: yellow;
+}
+
+    body.high-contrast main,
+    body.high-contrast .profile-info div,
+    body.high-contrast table {
+        background-color: black;
+        color: yellow;
+        border-color: yellow;
+    }
+
+    body.high-contrast h2,
+    body.high-contrast h3,
+    body.high-contrast strong,
+    body.high-contrast th {
+        color: yellow;
+    }
+
+    body.high-contrast .btn-primary,
+    body.high-contrast .btn-primary-large {
+        background-color: yellow;
+        color: black;
+    }
+
+        body.high-contrast .btn-primary:hover,
+        body.high-contrast .btn-primary-large:hover {
+            background-color: white;
+            color: black;
+        }
+
+/* Контрастный режим (зеленый на коричневом) */
+body.high-contrast1 {
+    background-color: #4d2600; /* Темно-коричневый */
+    color: #63ff59; /* Ярко-зеленый */
+}
+
+    body.high-contrast1 main,
+    body.high-contrast1 .profile-info div,
+    body.high-contrast1 table {
+        background-color: #4d2600;
+        color: #63ff59;
+        border-color: #63ff59;
+    }
+
+    body.high-contrast1 h2,
+    body.high-contrast1 h3,
+    body.high-contrast1 strong,
+    body.high-contrast1 th {
+        color: #63ff59;
+    }
+
+    body.high-contrast1 .btn-primary,
+    body.high-contrast1 .btn-primary-large {
+        background-color: #63ff59;
+        color: #4d2600;
+    }
+
+        body.high-contrast1 .btn-primary:hover,
+        body.high-contrast1 .btn-primary-large:hover {
+            background-color: white;
+            color: #4d2600;
+        }
+
+/* Контрастный режим (черный текст на голубом фоне) */
+body.high-contrast2 {
+    background-color: #85eeff; /* Голубой */
+    color: black;
+}
+
+    body.high-contrast2 main,
+    body.high-contrast2 .profile-info div,
+    body.high-contrast2 table {
+        background-color: #85eeff;
+        color: black;
+        border-color: black;
+    }
+
+    body.high-contrast2 h2,
+    body.high-contrast2 h3,
+    body.high-contrast2 strong,
+    body.high-contrast2 th {
+        color: black;
+    }
+
+    body.high-contrast2 .btn-primary,
+    body.high-contrast2 .btn-primary-large {
+        background-color: black;
+        color: #85eeff;
+    }
+
+        body.high-contrast2 .btn-primary:hover,
+        body.high-contrast2 .btn-primary-large:hover {
+            background-color: white;
+            color: black;
+        }
+
+/* Обычный режим */
+.table a {
+    color: dodgerblue; /* Фиолетовый */
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+    .table a:hover {
+        color: darkviolet;
+        text-decoration: underline;
+    }
+
+/* Высокий контраст (черный фон, желтый текст) */
+.high-contrast .table a {
+    color: yellow; /* Желтые ссылки */
+}
+
+    .high-contrast .table a:hover {
+        color: orange; /* Оранжевый при наведении */
+    }
+
+/* Высокий контраст 1 (желтый фон, черный текст) */
+.high-contrast1 .table a {
+    color: #63ff59; /* Черные ссылки */
+}
+
+    .high-contrast1 .table a:hover {
+        color: darkblue; /* Темно-синие при наведении */
+    }
+
+/* Высокий контраст 2 (синий фон, белый текст) */
+.high-contrast2 .table a {
+    color: black; /* Белые ссылки */
+}
+
+    .high-contrast2 .table a:hover {
+        color: lightgray; /* Светло-серые при наведении */
+    }
+
+
+.large-text .btn-primary-large {
+    font-size: 1.5rem; /* Увеличенный размер текста */
+    transition: transform 0.2s ease;
+}

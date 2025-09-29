@@ -1,0 +1,575 @@
+﻿body {
+    background: silver;
+}
+
+h1, h2, h4 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Базовые стили */
+.feedback-form,
+.delete-form {
+    width: 50%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 2px solid black;
+}
+.btn-secondary {
+    width: 100%;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    background-color: #ff6a00;
+
+}
+
+.feedback-title,
+.delete-title {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.feedback-form input,
+.feedback-form textarea,
+.delete-info dd {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.feedback-form button[type="submit"],
+.btn-delete {
+    width: 100%;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    background-color: #ff6a00;
+    color: white;
+}
+
+    .feedback-form button[type="submit"]:hover,
+    .btn-delete:hover {
+        background-color: #e67600;
+    }
+
+/* Таблица фидбеков */
+.feedback-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #ff6a00; /* Обводка таблицы */
+}
+
+    .feedback-table th,
+    .feedback-table td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .feedback-table th {
+        background-color: #ff6a00; /* Цвет шапки таблицы */
+        color: white;
+        text-align: center;
+    }
+
+    .feedback-table tr:hover {
+        background-color: #f1f1f1;
+    }
+
+/* Детали профиля */
+.profile-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    width: 60%;
+    margin: 0 auto;
+}
+
+    .profile-details p {
+        line-height: 1.6;
+        padding: 10px;
+        border-radius: 8px;
+        width: 100%;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+        .profile-details p strong {
+            flex: 1;
+            text-align: left;
+        }
+
+        .profile-details p span {
+            flex: 2;
+            text-align: right;
+        }
+
+/* Кнопки */
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+    .btn-group a {
+        display: inline-block;
+        padding: 12px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        text-align: center;
+    }
+
+        .btn-group a:hover {
+            background-color: #0056b3;
+        }
+
+/* Модальное окно */
+.modal-footer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+    .modal-footer .btn {
+        flex: 1;
+        padding: 12px;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .modal-footer .btn-delete {
+        border: none;
+    }
+
+        .modal-footer .btn-delete:hover {
+            background-color: #e63e00;
+        }
+
+    .modal-footer .btn-close {
+        background-color: #ccc;
+        color: #333;
+        border: none;
+    }
+
+        .modal-footer .btn-close:hover {
+            background-color: #bbb;
+        }
+
+/* Высокий контраст (черный фон, желтый текст) */
+.high-contrast .modal-content {
+    background: black;
+    color: yellow;
+    border: 2px solid yellow;
+}
+
+.high-contrast .close {
+    color: yellow;
+}
+
+    .high-contrast .close:hover,
+    .high-contrast .close:focus {
+        color: #cccc00;
+    }
+
+.high-contrast .btn-secondary {
+    background-color: yellow;
+    color: black;
+}
+
+    .high-contrast .btn-secondary:hover {
+        background-color: #cccc00;
+    }
+
+.high-contrast .btn-delete {
+    background-color: yellow;
+    color: black;
+}
+
+    .high-contrast .btn-delete:hover {
+        background-color: #cccc00;
+    }
+
+/* Высокий контраст 1 (темно-желтый фон, зеленый текст) */
+.high-contrast1 .modal-content {
+    background: #785216;
+    color: #63ff59;
+    border: 2px solid #63ff59;
+}
+
+.high-contrast1 .close {
+    color: #63ff59;
+}
+
+    .high-contrast1 .close:hover,
+    .high-contrast1 .close:focus {
+        color: #4cc546;
+    }
+
+.high-contrast1 .btn-secondary {
+    background-color: #63ff59;
+    color: #785216;
+}
+
+    .high-contrast1 .btn-secondary:hover {
+        background-color: #4cc546;
+    }
+
+.high-contrast1 .btn-delete {
+    background-color: #63ff59;
+    color: #785216;
+}
+
+    .high-contrast1 .btn-delete:hover {
+        background-color: #4cc546;
+    }
+
+/* Высокий контраст 2 (синий фон, черный текст) */
+.high-contrast2 .modal-content {
+    background: #85eeff;
+    color: black;
+    border: 2px solid black;
+}
+
+.high-contrast2 .close {
+    color: black;
+}
+
+    .high-contrast2 .close:hover,
+    .high-contrast2 .close:focus {
+        color: #222;
+    }
+
+.high-contrast2 .btn-secondary {
+    background-color: black;
+    color: #85eeff;
+}
+
+    .high-contrast2 .btn-secondary:hover {
+        background-color: #222;
+    }
+
+.high-contrast2 .btn-delete {
+    background-color: black;
+    color: #85eeff;
+}
+
+    .high-contrast2 .btn-delete:hover {
+        background-color: #222;
+    }
+
+/* Высокий контраст (черный фон, желтый текст) */
+.high-contrast .feedback-form,
+.high-contrast .delete-form {
+    background: black;
+    color: yellow;
+    border: 2px solid yellow;
+}
+
+    .high-contrast .feedback-form input,
+    .high-contrast .feedback-form textarea,
+    .high-contrast .delete-info dd {
+        background: black;
+        color: yellow;
+        border: 1px solid yellow;
+    }
+
+    .high-contrast .feedback-form button,
+    .high-contrast .btn-delete {
+        background: yellow;
+        color: black;
+    }
+
+        .high-contrast .feedback-form button:hover,
+        .high-contrast .btn-delete:hover {
+            background: #cccc00;
+        }
+
+.high-contrast .feedback-table {
+    border: 2px solid yellow;
+}
+
+    .high-contrast .feedback-table th {
+        background-color: yellow;
+        color: black;
+    }
+
+.high-contrast .btn-group a {
+    background-color: yellow;
+    color: black;
+}
+
+    .high-contrast .btn-group a:hover {
+        background-color: #cccc00;
+    }
+
+.high-contrast .profile-details {
+    background: black;
+    color: yellow;
+}
+
+    .high-contrast .profile-details p {
+        background: black;
+        color: yellow;
+        border: 1px solid yellow;
+    }
+
+/* Высокий контраст 1 (темно-желтый фон, зеленый текст) */
+.high-contrast1 .feedback-form,
+.high-contrast1 .delete-form {
+    background: #785216;
+    color: #63ff59;
+    border: 2px solid #63ff59;
+}
+
+    .high-contrast1 .feedback-form input,
+    .high-contrast1 .feedback-form textarea,
+    .high-contrast1 .delete-info dd {
+        background: #785216;
+        color: #63ff59;
+        border: 1px solid #63ff59;
+    }
+
+    .high-contrast1 .feedback-form button,
+    .high-contrast1 .btn-delete {
+        background: #63ff59;
+        color: #785216;
+    }
+
+        .high-contrast1 .feedback-form button:hover,
+        .high-contrast1 .btn-delete:hover {
+            background: #4cc546;
+        }
+
+.high-contrast1 .feedback-table {
+    border: 2px solid #63ff59;
+}
+
+    .high-contrast1 .feedback-table th {
+        background-color: #63ff59;
+        color: #785216;
+    }
+
+.high-contrast1 .btn-group a {
+    background-color: #63ff59;
+    color: #785216;
+}
+
+    .high-contrast1 .btn-group a:hover {
+        background-color: #4cc546;
+    }
+
+.high-contrast1 .profile-details {
+    background: #785216;
+    color: #63ff59;
+}
+
+    .high-contrast1 .profile-details p {
+        background: #785216;
+        color: #63ff59;
+        border: 1px solid #63ff59;
+    }
+
+/* Высокий контраст 2 (синий фон, черный текст) */
+.high-contrast2 .feedback-form,
+.high-contrast2 .delete-form {
+    background: #85eeff;
+    color: black;
+    border: 2px solid black;
+}
+
+    .high-contrast2 .feedback-form input,
+    .high-contrast2 .feedback-form textarea,
+    .high-contrast2 .delete-info dd {
+        background: #85eeff;
+        color: black;
+        border: 1px solid black;
+    }
+
+    .high-contrast2 .feedback-form button,
+    .high-contrast2 .btn-delete {
+        background: black;
+        color: #85eeff;
+    }
+
+        .high-contrast2 .feedback-form button:hover,
+        .high-contrast2 .btn-delete:hover {
+            background: #222;
+        }
+
+.high-contrast2 .feedback-table {
+    border: 2px solid black;
+}
+
+    .high-contrast2 .feedback-table th {
+        background-color: black;
+        color: #85eeff;
+    }
+
+.high-contrast2 .btn-group a {
+    background-color: black;
+    color: #85eeff;
+}
+
+    .high-contrast2 .btn-group a:hover {
+        background-color: #222;
+    }
+
+.high-contrast2 .profile-details {
+    background: #85eeff;
+    color: black;
+}
+
+    .high-contrast2 .profile-details p {
+        background: #85eeff;
+        color: black;
+        border: 1px solid black;
+    }
+
+
+/* Общие стили для кнопок */
+.excursion-link {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #ff6a00;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 2px;
+}
+
+    .excursion-link:hover {
+        background-color: #e67600;
+    }
+
+/* Высокий контраст (черный фон, желтый текст) */
+.high-contrast .excursion-link {
+    background-color: yellow;
+    color: black;
+}
+
+    .high-contrast .excursion-link:hover {
+        background-color: #cccc00;
+    }
+
+/* Высокий контраст 1 (темно-желтый фон, зеленый текст) */
+.high-contrast1 .excursion-link {
+    background-color: #63ff59;
+    color: #785216;
+}
+
+    .high-contrast1 .excursion-link:hover {
+        background-color: #4cc546;
+    }
+
+/* Высокий контраст 2 (синий фон, черный текст) */
+.high-contrast2 .excursion-link {
+    background-color: black;
+    color: #85eeff;
+}
+
+    .high-contrast2 .excursion-link:hover {
+        background-color: #222;
+    }
+
+/* Стили для уведомлений */
+.alert-success {
+    width: 50%;
+    max-width: 500px;
+    color: #721c24 !important;
+    background-color: #d4edda;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px auto;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Стили для кнопки .btn-primary */
+.btn-primary {
+    background-color: #ff6a00; /* Синий цвет */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+    .btn-primary:hover {
+        background-color: #e67600; /* Темнее синий при наведении */
+    }
+
+/* Контрастные режимы */
+.high-contrast .btn-primary {
+    background-color: yellow;
+    color: black;
+}
+
+.high-contrast1 .btn-primary {
+    background-color: #63ff59;
+    color: #785216;
+}
+
+.high-contrast2 .btn-primary {
+    background-color: black;
+    color: #85eeff;
+}
+
+/* Стили для текста ошибок валидации */
+.text-danger {
+    color: #dc3545; /* Красный цвет */
+    margin-top: 5px; /* Отступ сверху */
+    font-weight: bold;
+}
+
+
+.large-text .btn-primary {
+    font-size: 1.5rem; /* Увеличенный размер текста */
+    transition: transform 0.2s ease;
+}
+
+.large-text .btn-delete {
+    font-size: 1.5rem; /* Увеличенный размер текста */
+    transition: transform 0.2s ease;
+}
+
+.large-text .btn-secondary {
+    font-size: 1.5rem; /* Увеличенный размер текста */
+    transition: transform 0.2s ease;
+}

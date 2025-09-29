@@ -1,0 +1,674 @@
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\appsettings.json
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\site.staticwebassets.runtime.json
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\site.staticwebassets.endpoints.json
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\site.exe
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\site.deps.json
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\site.runtimeconfig.json
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\site.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\site.pdb
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Humanizer.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Npgsql.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Site\site\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.AssemblyInfo.cs
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.RazorAssemblyInfo.cache
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.RazorAssemblyInfo.cs
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\scopedcss\bundle\site.styles.css
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\scopedcss\projectbundle\site.bundle.scp.css
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\nc4k4f9gh9-61n19gt1b8.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\7rk79a0twz-xtxxf3hu2r.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\vhxqrwiaoo-agp80tu62r.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\l44wx2le40-st1cbwfwo5.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\tkw8jvq9gk-unj9p35syc.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\aok7in9hbf-5vj65cig9w.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\7kpi1llsdu-q2ku51ktnl.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\xxlp5l6vf1-2q4vfeazbq.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\z6vp76umm8-n1oizzvkh6.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\1q3dx7nnhe-o371a8zbv2.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\olw7lo0yvx-7na4sro3qu.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\r7nd5jn5sy-jeal3x0ldm.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\avrb1lkmv7-f8imaxxbri.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\13zctmku0e-okkk44j0xs.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\cq9cn55erg-0wve5yxp74.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\x5s8ri7uu2-cwzlr5n8x4.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\rzpig56dk2-npxfuf8dg6.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\v0663r35s7-wmug9u23qg.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\4pjyuk49ee-tey0rigmnh.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\s80tx7x8m4-j75batdsum.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\b46dcgyg1d-16095smhkz.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\25n2vz8q5h-vy0bq9ydhf.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\m95j9vrspm-b4skse8du6.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\tr5brwbfv9-ab1c3rmv7g.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\3q35xzr19k-u3xrusw2ol.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\8gtmv4wdx9-56d2bn4wt9.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\yuqexth1n6-mpyigms19s.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\8jh9d46tav-73kdqttayv.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\4hooxdu2sv-bpk8xqwxhs.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\8l5afn6u6s-8inm30yfxf.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\8w4jnsevgc-ve6x09088i.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\cjegz7hmge-4gxs3k148c.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\8brk6174hb-9b9oa1qrmt.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\dcthpmw27n-fctod5rc9n.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\1vz8slk3bu-l2av4jpuoj.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\yys6t7eqog-kbynt5jhd9.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\znu09em99e-25iw1kog22.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\2fqalxdgap-c2nslu3uf3.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\2mnzxe5tta-m39kt2b5c9.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\j84gks55wd-2lgwfvgpvi.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\h7cn478g1e-um2aeqy4ik.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\06ebqwbbrg-wsezl0heh6.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\bixbna7z1s-o4kw7cc6tf.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\xq6pz6xfkm-6ukhryfubh.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\nlpcuj96is-zwph15dxgs.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\r08vxkf5h5-u33ctipx7g.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\66v50saljt-47otxtyo56.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\9cprl3938x-4v8eqarkd7.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\b4qwtgue3q-356vix0kms.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\dc531g3au9-ay5nd8zt9x.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\tau4u2k2jl-9oaff4kq20.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\26v9s3eon7-pzqfkb6aqo.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\oshwfhhnwv-b7iojwaux1.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\rurmdd5yiu-x0q3zqp4vz.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\1gf18i8sly-fwhahm2icz.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\053jdjxnpx-dd6z7egasc.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\mqfu0rgebq-5pze98is44.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\ambie287sh-mlv21k5csn.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\c3g0gs82qn-yelnjzhe78.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\lxcqjtek1v-yelnjzhe78.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.site.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.site.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.build.site.props
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.site.props
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.site.props
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.csproj.Up2Date
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.dll
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\refint\site.dll
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.pdb
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\site.genruntimeconfig.cache
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\ref\site.dll
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\bhg78cg963-9yoyqd4ww8.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\ijkxvckf2m-mnsbqmksbh.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\bjftf6ulre-4r8d2zbjvc.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\2u2wcqcfq3-di5mg56nqn.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\imvyipibsj-mk6w0fupwz.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\7ny4se09ap-vhxpwnytb9.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\ec2zpk3f3y-te2nibh2er.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\cixok0w45z-e1lwh6m2rt.gz
+C:\Users\USER\Desktop\Site\site\obj\Debug\net9.0\compressed\gwnmqnjdje-mwyp5txp0j.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\appsettings.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\site.staticwebassets.runtime.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\site.staticwebassets.endpoints.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\site.exe
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\site.deps.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\site.runtimeconfig.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\site.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\site.pdb
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Npgsql.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.csproj.AssemblyReference.cache
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.AssemblyInfoInputs.cache
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.AssemblyInfo.cs
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.csproj.CoreCompileInputs.cache
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.RazorAssemblyInfo.cache
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.RazorAssemblyInfo.cs
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\scopedcss\bundle\site.styles.css
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\scopedcss\projectbundle\site.bundle.scp.css
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\ijkxvckf2m-mnsbqmksbh.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\gwnmqnjdje-mwyp5txp0j.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\cixok0w45z-e1lwh6m2rt.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\imvyipibsj-mk6w0fupwz.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\7ny4se09ap-vhxpwnytb9.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\2u2wcqcfq3-di5mg56nqn.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\ec2zpk3f3y-te2nibh2er.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\nc4k4f9gh9-61n19gt1b8.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\bjftf6ulre-4r8d2zbjvc.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\7rk79a0twz-xtxxf3hu2r.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\bhg78cg963-9yoyqd4ww8.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\vhxqrwiaoo-agp80tu62r.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\l44wx2le40-st1cbwfwo5.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\tkw8jvq9gk-unj9p35syc.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\aok7in9hbf-5vj65cig9w.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\7kpi1llsdu-q2ku51ktnl.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\xxlp5l6vf1-2q4vfeazbq.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\z6vp76umm8-n1oizzvkh6.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\1q3dx7nnhe-o371a8zbv2.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\olw7lo0yvx-7na4sro3qu.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\r7nd5jn5sy-jeal3x0ldm.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\avrb1lkmv7-f8imaxxbri.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\13zctmku0e-okkk44j0xs.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\cq9cn55erg-0wve5yxp74.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\x5s8ri7uu2-cwzlr5n8x4.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\rzpig56dk2-npxfuf8dg6.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\v0663r35s7-wmug9u23qg.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\4pjyuk49ee-tey0rigmnh.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\s80tx7x8m4-j75batdsum.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\b46dcgyg1d-16095smhkz.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\25n2vz8q5h-vy0bq9ydhf.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\m95j9vrspm-b4skse8du6.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\tr5brwbfv9-ab1c3rmv7g.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\3q35xzr19k-u3xrusw2ol.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\8gtmv4wdx9-56d2bn4wt9.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\yuqexth1n6-mpyigms19s.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\8jh9d46tav-73kdqttayv.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\4hooxdu2sv-bpk8xqwxhs.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\8l5afn6u6s-8inm30yfxf.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\8w4jnsevgc-ve6x09088i.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\cjegz7hmge-4gxs3k148c.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\8brk6174hb-9b9oa1qrmt.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\dcthpmw27n-fctod5rc9n.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\1vz8slk3bu-l2av4jpuoj.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\yys6t7eqog-kbynt5jhd9.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\znu09em99e-25iw1kog22.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\2fqalxdgap-c2nslu3uf3.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\2mnzxe5tta-m39kt2b5c9.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\j84gks55wd-2lgwfvgpvi.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\h7cn478g1e-um2aeqy4ik.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\06ebqwbbrg-wsezl0heh6.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\bixbna7z1s-o4kw7cc6tf.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\xq6pz6xfkm-6ukhryfubh.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\nlpcuj96is-zwph15dxgs.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\r08vxkf5h5-u33ctipx7g.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\66v50saljt-47otxtyo56.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\9cprl3938x-4v8eqarkd7.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\b4qwtgue3q-356vix0kms.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\dc531g3au9-ay5nd8zt9x.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\tau4u2k2jl-9oaff4kq20.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\26v9s3eon7-pzqfkb6aqo.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\oshwfhhnwv-b7iojwaux1.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\rurmdd5yiu-x0q3zqp4vz.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\1gf18i8sly-fwhahm2icz.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\053jdjxnpx-dd6z7egasc.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\mqfu0rgebq-5pze98is44.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\ambie287sh-mlv21k5csn.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\c3g0gs82qn-yelnjzhe78.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\compressed\lxcqjtek1v-yelnjzhe78.gz
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.site.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.site.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.build.site.props
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.site.props
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.site.props
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.csproj.Up2Date
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\refint\site.dll
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.pdb
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\site.genruntimeconfig.cache
+C:\Users\Татьяна\Downloads\Telegram Desktop\Site (2)\Site\site\obj\Debug\net9.0\ref\site.dll

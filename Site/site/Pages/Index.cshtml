@@ -1,0 +1,59 @@
+﻿@page
+@model site.Pages.IndexModel
+@{
+    ViewData["Title"] = "Экскурсии";
+}
+
+<head>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<h1>Экскурсионный сайт</h1>
+<!-- Контейнер для фильтрации и поиска -->
+<div class="filter-search-container">
+    <form method="get" class="filter-form">
+        <label for="categoryFilter">Выберите категорию:</label>
+        <select name="category" id="categoryFilter" class="form-select" onchange="this.form.submit()">
+            <option value="">Все категории</option>
+            @foreach (var category in Model.Categories)
+            {
+                <option value="@category" selected="@(Model.SelectedCategory == category ? "selected" : null)">
+                    @category
+                </option>
+            }
+        </select>
+    </form>
+
+    <form method="get" class="search-form">
+        <label for="search">Поиск по названию:</label>
+        <input type="text" name="search" id="search" class="form-control" />
+        <button type="submit" class="btn btn-primary">Найти</button>
+    </form>
+</div>
+
+<div class="excursions-container">
+    @foreach (var excursion in Model.Excursions)
+    {
+        <div class="excursion-card">
+            <h3>
+                @if (User?.Identity?.IsAuthenticated ?? false)
+                {
+                    <a asp-page="/Excursions/Details" asp-route-id="@excursion.Id">@excursion.Name</a>
+                }
+                else
+                {
+                    <a asp-page="/Excursions/UserDetails" asp-route-id="@excursion.Id">@excursion.Name</a>
+                }
+            </h3>
+
+            <span class="badge bg-primary">@excursion.Category</span>
+
+            <p>@excursion.Description</p>
+
+            @if (excursion.Images.Any())
+            {
+                <img src="@excursion.Images[0].Url" alt="@excursion.Images[0].Description" />
+            }
+        </div>
+    }
+</div>

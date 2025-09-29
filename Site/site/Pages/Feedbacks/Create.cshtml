@@ -1,0 +1,57 @@
+﻿@page
+@model site.Pages.Feedbacks.CreateModel
+
+@{
+    ViewData["Title"] = "Обратная связь";
+}
+
+<head>
+    <link rel="stylesheet" href="~/css/contact.css" asp-append-version="true" />
+</head>
+
+<div class="feedback-container">
+    <h1 class="feedback-title">Оставьте обратную связь!</h1>
+    <hr />
+    <form method="post" class="feedback-form">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="form-group">
+            <label asp-for="Feedback.Name" class="control-label">Имя <span class="text-danger">*</span></label>
+            <input asp-for="Feedback.Name" class="form-control" />
+            <span asp-validation-for="Feedback.Name" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Feedback.Surname" class="control-label">Фамилия <span class="text-danger">*</span></label>
+            <input asp-for="Feedback.Surname" class="form-control" />
+            <span asp-validation-for="Feedback.Surname" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Feedback.Age" class="control-label">Возраст <span class="text-danger">*</span></label>
+            <input asp-for="Feedback.Age" type="number" class="form-control" />
+            <span asp-validation-for="Feedback.Age" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Feedback.Email" class="control-label">Email <span class="text-danger">*</span></label>
+            <input asp-for="Feedback.Email" type="email" class="form-control" min="0" max="120" />
+            <span asp-validation-for="Feedback.Email" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Feedback.Message" class="control-label">Сообщение <span class="text-danger">*</span></label>
+            <textarea asp-for="Feedback.Message" class="form-control"></textarea>
+            <span asp-validation-for="Feedback.Message" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Отправить</button>
+    </form>
+</div>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["SuccessMessage"]
+    </div>
+}

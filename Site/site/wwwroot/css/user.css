@@ -1,0 +1,528 @@
+﻿/* Общие стили */
+body {
+    background: silver;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f9f9f9;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 500;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+h4 {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 20px 0;
+}
+
+/* Стили для списка деталей */
+/* Общие стили для текста экскурсии */
+/* Общие стили для текста экскурсии */
+.text-container {
+    display: block;
+    gap: 15px;
+    padding: 20px;
+    background: white; /* Белый фон по умолчанию */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: calc(100% - 330px); /* Оставляем место справа для аудиоплеера */
+    padding-right: 20px; /* Небольшой отступ от края */
+    color: #333; /* Цвет текста по умолчанию */
+}
+
+/* Стили для режима high-contrast */
+body.high-contrast .text-container {
+    background-color: black; /* Черный фон */
+    color: yellow; /* Желтый текст */
+    border: 2px solid yellow;
+}
+
+/* Стили для режима high-contrast1 */
+body.high-contrast1 .text-container {
+    background-color: #785216; /* коричневыйй фон */
+    color: #63ff59; /* зеленый текст */
+    border: 2px solid #63ff59;
+}
+
+/* Стили для режима high-contrast2 */
+body.high-contrast2 .text-container {
+    background-color: #85eeff; /* голубой фон */
+    color: black; /* черный текст */
+    border: 2px solid black;
+}
+
+/* Описание - жирное */
+dd:first-of-type {
+    font-weight: bold;
+   
+}
+
+/* Основной текст экскурсии */
+dl.row {
+    display: block;
+}
+
+dd {
+   
+    text-align: justify; /* Выравнивание текста по ширине */
+    margin-bottom: 15px; /* Отступ между абзацами */
+}
+
+/* Медиа-запросы для мобильных устройств */
+@media (max-width: 768px) {
+    .text-container {
+        padding: 15px;
+    }
+
+    dd {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+}
+
+
+
+
+
+
+/* Стили для картинок */
+.row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.border {
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+    .border:hover {
+        transform: scale(1.02);
+    }
+
+label.col-sm-2 {
+    font-weight: 500;
+    color: #555;
+    display: block;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Стили для кнопок */
+div > a {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px 5px;
+    background: #ff6a00;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+    div > a:hover {
+        background: #d96614;
+    }
+
+/* Аудио */
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    dl.row {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h4 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* Основные стили для аудио-проигрывателя */
+.audio-player {
+    position: fixed;
+    top: 85%;
+    right: 20px;
+    transform: translateY(-85%);
+    width: 320px; /* Фиксированная ширина */
+    height: 480px; /* Фиксированная высота */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    padding: 24px; /* Фиксированный отступ */
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden; /* Чтобы ничего не выходило за границы */
+}
+
+/* Стили для режима high-contrast */
+body.high-contrast .audio-player {
+    background-color: yellow; /* Черный фон */
+    color: black; /* Желтый текст */
+}
+
+/* Стили для режима high-contrast1 */
+body.high-contrast1 .audio-player {
+    background-color: #785216; /* коричневый фон */
+    color: #63ff59; /* зеленый текст */
+    border: 2px solid #63ff59;
+}
+
+/* Стили для режима high-contrast2 */
+body.high-contrast2 .audio-player {
+    background-color: #85eeff; /* голубой фон */
+    color: black; /* черный текст */
+    border: 2px solid black;
+}
+
+/* Название трека */
+.track-title {
+    font-size: 19px !important; /* Фиксированный размер шрифта */
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+}
+
+.track-artist {
+    font-size: 16px !important; /* Фиксированный размер шрифта */
+    margin: 8px 0;
+    text-align: center;
+}
+
+/* Изображение пластинки */
+.album-art {
+    width: 160px !important; /* Фиксированный размер */
+    height: 160px; /* Фиксированный размер */
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 16px auto;
+    display: flex;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.album-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Прогресс-бар */
+.progress-container {
+    width: 100%;
+    margin: 16px 0;
+}
+
+.progress {
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Время и длительность */
+.time-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px; /* Фиксированный размер шрифта */
+    color: black;
+    margin-bottom: 16px;
+}
+
+/* Управление воспроизведением */
+.controls {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px; /* Фиксированный отступ */
+    margin: 16px 0;
+}
+
+.play-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 48px; /* Фиксированный размер */
+    height: 48px; /* Фиксированный размер */
+    font-size: 19px !important; /* Фиксированный размер шрифта */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.speed-button {
+    background-color: #f1f1f1;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 16px; /* Фиксированный отступ */
+    font-size: 14px !important; /* Фиксированный размер шрифта */
+    cursor: pointer;
+}
+
+/* Громкость */
+.volume-container {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.volume {
+    width: 100%;
+    cursor: pointer;
+    color: black;
+}
+
+/* Карусель */
+.carousel-container {
+    max-width: 100%;
+    margin: 0 auto;
+    margin-bottom: 20px; /* Отступ между фото и деталями */
+}
+
+.carousel {
+    width: 100%;
+    max-width: calc(100% - 330px); /* Оставляем место справа для аудиоплеера */
+    padding-right: 20px; /* Небольшой отступ от края */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-inner img {
+    width: 100%;
+    height: 400px; /* Фиксированная высота для единообразия */
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    top: 50% !important; /* Центрируем по высоте */
+    transform: translateY(-50%); /* Корректируем положение */
+    width: auto; /* Оставляем стандартную ширину */
+}
+
+
+/* Модальное окно */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content-container {
+    position: relative;
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 35px;
+    color: white;
+    cursor: pointer;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 50px; /* Увеличиваем размер */
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.6); /* Затемнённый фон */
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.9); /* Более тёмный фон при наведении */
+}
+
+
+
+/* ======== Контрастные режимы ========= */
+
+/* High Contrast (черный фон, желтый текст) */
+body.high-contrast {
+    background-color: black;
+    color: yellow;
+}
+
+    body.high-contrast .audio-player {
+        background-color: yellow;
+        color: black;
+    }
+
+    body.high-contrast .track-title,
+    body.high-contrast .track-artist {
+        color: black;
+    }
+
+    body.high-contrast .play-button {
+        background-color: yellow;
+        color: black;
+        border: 2px solid black;
+    }
+
+    body.high-contrast .speed-button {
+        background-color: yellow;
+        color: black;
+        border: 2px solid black;
+    }
+
+/* High Contrast 1 (темно-желтый фон, зеленый текст) */
+body.high-contrast1 {
+    background-color: #785216;
+    color: #63ff59;
+}
+
+    body.high-contrast1 .audio-player {
+        background-color: #785216;
+        color: #63ff59;
+        border: 2px solid #63ff59;
+    }
+
+    body.high-contrast1 .track-title,
+    body.high-contrast1 .track-artist {
+        color: #63ff59;
+    }
+
+    body.high-contrast1 .play-button {
+        background-color: #63ff59;
+        color: #785216;
+    }
+
+    body.high-contrast1 .speed-button {
+        background-color: #63ff59;
+        color: #785216;
+    }
+
+/* High Contrast 2 (голубой фон, черный текст) */
+body.high-contrast2 {
+    background-color: #85eeff;
+    color: black;
+}
+
+    body.high-contrast2 .audio-player {
+        background-color: #85eeff;
+        color: black;
+        border: 2px solid black;
+    }
+
+    body.high-contrast2 .track-title,
+    body.high-contrast2 .track-artist {
+        color: black;
+    }
+
+    body.high-contrast2 .play-button {
+        background-color: black;
+        color: #85eeff;
+    }
+
+    body.high-contrast2 .speed-button {
+        background-color: black;
+        color: #85eeff;
+    }
+
+/* Обеспечиваем, чтобы ссылки не выходили за границы блока */
+.link-text {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+/* Контрастные блоки */
+body.high-contrast .contrast-block {
+    background-color: yellow;
+    color: black;
+    border: 2px solid black;
+}
+
+body.high-contrast1 .contrast-block {
+    background-color: #63ff59;
+    color: #785216;
+    border: 2px solid #785216;
+}
+
+body.high-contrast2 .contrast-block {
+    background-color: #85eeff;
+    color: black;
+    border: 2px solid black;
+}
+
+/* Контрастные кнопки */
+body.high-contrast .contrast-button {
+    background-color: yellow;
+    color: black;
+    border: 2px solid black;
+}
+
+body.high-contrast1 .contrast-button {
+    background-color: #63ff59;
+    color: #785216;
+    border: 2px solid #785216;
+}
+
+body.high-contrast2 .contrast-button {
+    background-color: black;
+    color: #85eeff;
+    border: 2px solid #85eeff;
+}

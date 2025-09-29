@@ -1,0 +1,32 @@
+﻿@page
+@model site.Pages.Authorization.LoginModel
+@{
+    ViewData["Title"] = "Вход";
+}
+<head>
+    <link rel="stylesheet" href="~/css/login.css" asp-append-version="true" />
+</head>
+
+<h2 class="text-center">Авторизация</h2>
+
+<form method="post">
+    <div class="form-group">
+        <label class="form-label">Email</label>
+        <input asp-for="Input.Email" class="form-input" />
+        <span asp-validation-for="Input.Email" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label class="form-label">Пароль</label>
+        <input asp-for="Input.Password" type="password" class="form-input" />
+        <span asp-validation-for="Input.Password" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="submit-button">Войти</button>
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <p class="error-message">@Html.Raw(TempData["ErrorMessage"])</p>
+
+    }
+</form>

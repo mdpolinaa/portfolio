@@ -1,0 +1,132 @@
+﻿@page
+@model site.Pages.Excursions.EditModel
+
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/function.css" asp-append-version="true" />
+</head>
+
+@{
+    ViewData["Title"] = "Изменение данных";
+}
+
+<div class="edit-container">
+    <h2>Изменение экскурсии</h2>
+
+    <div class="edit-form">
+        <form method="post" id="editForm">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Excursion.Id" />
+
+            <div class="form-group">
+                <label asp-for="Excursion.Name" class="control-label"></label>
+                <input asp-for="Excursion.Name" class="form-control" />
+                <span asp-validation-for="Excursion.Name" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Excursion.Description" class="control-label"></label>
+                <input asp-for="Excursion.Description" class="form-control" />
+                <span asp-validation-for="Excursion.Description" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Excursion.Category" class="control-label"></label>
+                <input asp-for="Excursion.Category" class="form-control" />
+                <span asp-validation-for="Excursion.Category" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Excursion.Text" class="control-label"></label>
+                <input asp-for="Excursion.Text" class="form-control" />
+                <span asp-validation-for="Excursion.Text" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Excursion.AudioUrl" class="control-label"></label>
+                <input asp-for="Excursion.AudioUrl" class="form-control" />
+                <span asp-validation-for="Excursion.AudioUrl" class="text-danger"></span>
+            </div>
+
+            <h2>Картинки</h2>
+            <div id="imageList">
+                @foreach (var image in Model.Excursion.Images)
+                {
+                    <div class="form-group border border-dark border-2 rounded mb-1">
+                        <input type="hidden" name="Images[@image.Id].Id" value="@image.Id" />
+                        <label class="control-label">Url</label>
+                        <input name="Images[@image.Id].Url" class="form-control" value="@image.Url" />
+                        <label class="control-label">Description</label>
+                        <input name="Images[@image.Id].Description" class="form-control" value="@image.Description" />
+                        <button type="button" class="btn btn-danger btn-sm mt-2" onclick="removeImage(this)">Удалить</button>
+                    </div>
+                }
+            </div>
+            <button type="button" class="btn btn-secondary" onclick="addImage()">Добавить изображение</button>
+
+            <br /><br />
+            <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#editModal">
+                Сохранить изменения
+            </button>
+
+            <div class="btn-cancel-container">
+                <a asp-page="/Index" class="btn-cancel">Список экскурсий</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+<!-- Модальное окно -->
+<div class="modal fade" id="editModal" tabindex="-1" aria-labelledby="editModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="editModalLabel">Подтверждение изменений</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Вы уверены, что хотите сохранить изменения?
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+                <button type="submit" class="btn btn-primary" onclick="document.getElementById('editForm').submit();">
+                    Сохранить
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function addImage() {
+        var imageList = document.getElementById("imageList");
+        var index = imageList.children.length;
+
+        var newImageGroup = document.createElement("div");
+        newImageGroup.classList.add("form-group", "border", "border-dark", "border-2", "rounded", "mb-1");
+        newImageGroup.innerHTML = `
+            <label class="control-label">Url</label>
+            <input name="Excursion.Images[${index}].Url" class="form-control" />
+            <label class="control-label">Description</label>
+            <input name="Excursion.Images[${index}].Description" class="form-control" />
+            <button type="button" class="btn btn-danger btn-sm mt-2" onclick="removeImage(this)">Удалить</button>
+        `;
+        imageList.appendChild(newImageGroup);
+    }
+
+    function removeImage(button) {
+        var imageGroup = button.closest(".form-group");
+        if (imageGroup) {
+            var hiddenInput = document.createElement("input");
+            hiddenInput.type = "hidden";
+            hiddenInput.name = "DeletedImages";
+            hiddenInput.value = imageGroup.querySelector("input[name^='Images']").value;
+            document.getElementById("imageList").appendChild(hiddenInput);
+
+            imageGroup.remove();
+        }
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

@@ -1,0 +1,67 @@
+﻿@page
+@model site.Pages.Excursions.DetailsModel
+
+<head>
+    <link rel="stylesheet" href="~/css/user.css" asp-append-version="true" />
+</head>
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Подробная информация</h1>
+
+<div>
+    <h4>Экскурсия</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Excursion.Name)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Excursion.Name)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Excursion.Description)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Excursion.Description)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Excursion.Category)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Excursion.Category)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Excursion.Text)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Excursion.Text)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Excursion.AudioUrl)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Excursion.AudioUrl)
+        </dd>
+    </dl>
+
+    <h2>Картинки</h2>
+    <div class="row">
+        @foreach (var img in Model.Excursion.Images)
+        {
+            <div class="border border-dark border-2 rounded mb-1 contrast-block">
+                <label class="col-sm-2">Ссылка:</label>
+                <p class="link-text">@img.Url</p>
+                <label class="col-sm-2">Описание:</label>
+                <p>@img.Description</p>
+            </div>
+        }
+    </div>
+</div>
+<div>
+    <a class="contrast-button" asp-page="./Edit" asp-route-id="@Model.Excursion.Id">Изменить</a> |
+    <a class="contrast-button" asp-page="./Delete" asp-route-id="@Model.Excursion.Id">Удалить</a> |
+    <a class="contrast-button" asp-page="/Index">Список экскурсий</a>
+</div>
+

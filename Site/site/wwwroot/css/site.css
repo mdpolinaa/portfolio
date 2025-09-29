@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: silver;
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 30px;
+}
+
+/* Шапка */
+header {
+    width: 100%;
+    padding: 15px;
+    color: #fff;
+    background: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 40px;
+    font-family: "Gabriola";
+}
+
+.logo-img {
+    width: 40px; /* Размер логотипа, можно изменить */
+    height: auto;
+    margin-right: 10px;
+}
+
+
+
+    header nav a {
+        color: #fff;
+        text-decoration: none;
+        margin-left: 15px;
+        font-size: 20px;
+    }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+/* Контейнер для экскурсий */
+.excursions-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(350px, 1fr)); /* Увеличиваем минимальный размер */
+    gap: 25px; /* Чуть больше отступ */
+    padding: 20px;
+    width: 90%; /* Можно немного увеличить ширину */
+    margin: 0 auto;
+}
+
+/* Карточка экскурсии */
+.excursion-card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    padding: 15px;
+    text-align: center;
+    border: 2px solid black; /* Черная обводка */
+}
+
+    .excursion-card:hover {
+        transform: scale(1.05);
+    }
+
+    .excursion-card h3 {
+        font-size: 22px;
+        color: #333;
+        margin-bottom: 10px;
+    }
+
+    .excursion-card a {
+        text-decoration: none;
+        color: #007bff;
+    }
+
+        .excursion-card a:hover {
+            text-decoration: underline;
+        }
+
+    .excursion-card .badge {
+        padding: 5px 10px;
+        border-radius: 5px;
+    }
+
+    .excursion-card p {
+        margin: 10px 0;
+        text-align: left;
+    }
+
+    .excursion-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+
+/* Центрирование формы фильтрации и поиска */
+.filter-search-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Увеличенный отступ */
+    margin: 30px auto;
+    width: 90%; /* Увеличена ширина */
+    max-width: 1000px;
+}
+
+/* Формы фильтрации и поиска */
+.filter-form,
+.search-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px; /* Увеличенный размер */
+    padding: 20px; /* Добавлен padding для лучшего внешнего вида */
+    background: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 90%; /* Увеличена ширина */
+    max-width: 1000px;
+}
+
+.large-text .filter-form label,
+.large-text .search-form label,
+.large-text .filter-form select,
+.large-text .search-form input,
+.large-text .search-form button {
+    font-size: 32px; /* Увеличенный текст */
+}
+
+
+/* Высокий контраст (черный фон, белый текст) */
+.high-contrast .filter-form,
+.high-contrast .search-form {
+    background: black;
+    color: yellow;
+}
+
+/* Высокий контраст 1 (желтый фон, черный текст) */
+.high-contrast1 .filter-form,
+.high-contrast1 .search-form {
+    background: #785216;
+    color: #63ff59;
+}
+
+/* Высокий контраст 2 (синий фон, белый текст) */
+.high-contrast2 .filter-form,
+.high-contrast2 .search-form {
+    background: #85eeff;
+    color: black;
+}
+
+
+    /* Заголовки */
+    .filter-form label,
+    .search-form label {
+        font-size: 18px; /* Увеличен шрифт */
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+
+    /* Поля ввода и выбора */
+    .filter-form select,
+    .search-form input {
+        padding: 15px; /* Увеличенный padding */
+        width: 100%;
+        font-size: 18px; /* Крупнее текст */
+        border-radius: 8px; /* Более сглаженные углы */
+        border: 2px solid #ccc; /* Увеличена толщина границы */
+        text-align: center;
+    }
+
+    /* Кнопка поиска */
+    .search-form button {
+        padding: 15px 20px; /* Сделана больше */
+        font-size: 20px; /* Крупнее текст */
+        background: #ff6a00;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 15px;
+        font-weight: bold;
+        transition: 0.3s;
+        width: 100%;
+    }
+
+        .search-form button:hover {
+            background: #d96614;
+        }
+
+/* Высокий контраст (черный фон, желтый текст) */
+.high-contrast .search-form button {
+    background: yellow;
+    color: black;
+    border: 2px solid black;
+}
+
+    .high-contrast .search-form button:hover {
+        background: #cccc00;
+    }
+
+/* Высокий контраст 1 (темно-желтый фон, зеленый текст) */
+.high-contrast1 .search-form button {
+    background: #63ff59;
+    color: #785216;
+}
+
+    .high-contrast1 .search-form button:hover {
+        background: #5a3d10;
+    }
+
+/* Высокий контраст 2 (синий фон, черный текст) */
+.high-contrast2 .search-form button {
+    background: black;
+    color: #85eeff;
+}
+
+    .high-contrast2 .search-form button:hover {
+        background: #5ecadd;
+    }
+
+
+/* Медиа-запросы для адаптивности */
+@media (max-width: 1024px) {
+    .excursions-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .excursions-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* Подвал */
+footer {
+    margin-top: 50px;
+    text-align: center;
+    width: 100%;
+    padding: 25px 0;
+    color: #fff;
+    background: #333;
+    border-top: 2px solid #000;
+}
+
+/* Увеличенный шрифт */
+.large-text {
+    font-size: 1.2em;
+}
+
+    .large-text h2,
+    .large-text h3 {
+        font-size: 1.5em;
+    }
+
+    .large-text p,
+    .large-text label,
+    .large-text a {
+        font-size: 1.2em;
+    }
+
+/* Уменьшенный шрифт */
+.small-text {
+    font-size: 0.8em;
+}
+
+    .small-text h2,
+    .small-text h3 {
+        font-size: 1em;
+    }
+
+    .small-text p,
+    .small-text label,
+    .small-text a {
+        font-size: 0.9em;
+    }
+
+
+/* Стили для режима high-contrast */
+body.high-contrast .excursion-card,
+body.high-contrast .filter-form,
+body.high-contrast .search-form {
+    border: 2px solid yellow; /* Желтая обводка */
+}
+
+/* Стили для режима high-contrast1 */
+body.high-contrast1 .excursion-card,
+body.high-contrast1 .filter-form,
+body.high-contrast1 .search-form {
+    border: 2px solid #63ff59; /* Зеленая обводка */
+}
+
+/* Стили для режима high-contrast2 */
+body.high-contrast2 .excursion-card,
+body.high-contrast2 .filter-form,
+body.high-contrast2 .search-form {
+    border: 2px solid black; /* Черная обводка */
+}
+
+/* Обычный режим */
+.excursions-container a {
+    color: dodgerblue; /* синий */
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+    .excursions-container a:hover {
+        color: darkviolet;
+        text-decoration: underline;
+    }
+
+/* Высокий контраст (черный фон, желтый текст) */
+.high-contrast .excursions-container a {
+    color: yellow; /* Желтые ссылки */
+}
+
+    .high-contrast .excursions-container a:hover {
+        color: orange; /* Оранжевый при наведении */
+    }
+
+/* Высокий контраст 1 (желтый фон, черный текст) */
+.high-contrast1 .excursions-container a {
+    color: #63ff59; /* Черные ссылки */
+}
+
+    .high-contrast1 .excursions-container a:hover {
+        color: darkblue; /* Темно-синие при наведении */
+    }
+
+/* Высокий контраст 2 (синий фон, белый текст) */
+.high-contrast2 .excursions-container a {
+    color: black; /* Белые ссылки */
+}
+
+    .high-contrast2 .excursions-container a:hover {
+        color: lightgray; /* Светло-серые при наведении */
+    }
